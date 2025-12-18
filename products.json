@@ -1,0 +1,42 @@
+[
+    {
+        "img": "./egg.svg",
+        "title": "Eggs",
+        "price": 12
+    },
+    {
+        "img": "./cez.webp",
+        "title": "Good",
+        "price": 20
+    },
+    {
+        "img": "./rub.webp",
+        "title": "Cool",
+        "price": 25
+    },
+    {
+        "img": "./salad.webp",
+        "title": "Salad",
+        "price": 10
+    },
+    {
+        "img": "./egg.svg",
+        "title": "Eggs",
+        "price": 12
+    },
+    {
+        "img": "./cez.webp",
+        "title": "Good",
+        "price": 20
+    },
+    {
+        "img": "./rub.webp",
+        "title": "Cool",
+        "price": 25
+    },
+    {
+        "img": "./salad.webp",
+        "title": "Salad",
+        "price": 10
+    }
+]
